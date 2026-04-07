@@ -1,0 +1,10 @@
+{
+	"name": "Stone Wall",
+	"type": "wall",
+	"width": 5,
+	"height": 4,
+	"material": "stone",
+	"charges": 3,
+	"drop_zone": { "x": 100, "y": 640, "w": 420, "h": 80 },
+	"target_blocks": 8
+}

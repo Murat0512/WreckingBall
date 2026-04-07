@@ -1,0 +1,9 @@
+{
+	"name": "Brick Bridge",
+	"type": "bridge",
+	"span": 9,
+	"material": "brick",
+	"charges": 3,
+	"drop_zone": { "x": 430, "y": 640, "w": 420, "h": 80 },
+	"target_blocks": 5
+}

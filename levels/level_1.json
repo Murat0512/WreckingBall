@@ -1,0 +1,9 @@
+{
+	"name": "The Lean Tower",
+	"type": "tower",
+	"height": 6,
+	"material": "wood",
+	"charges": 2,
+	"drop_zone": { "x": 760, "y": 640, "w": 420, "h": 80 },
+	"target_blocks": 4
+}
